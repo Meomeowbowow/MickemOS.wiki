@@ -1,4 +1,4 @@
-### Basic Commands
+# Basic Commands
 - `help` - Shows the MickemOS Help Centre.
 - `echo` - Prompts for a line of text and echos back the entered text.
 - `kernel-ver` - Shows the current version of the MickemOS Kernel.
